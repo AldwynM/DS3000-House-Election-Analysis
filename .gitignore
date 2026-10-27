@@ -219,3 +219,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 .env
+.vscode/
+expenditure_data/
+expenditures_batch_1.csv
+.ipynb_checkpoints/
