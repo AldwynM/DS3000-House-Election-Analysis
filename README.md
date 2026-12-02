@@ -27,3 +27,13 @@ Data was retrieved on November 13, 2026. Counts may change slightly if the noteb
 
 ## How to Run
 Requires `pandas`, `requests`, `python-dotenv`, `matplotlib`, and `seaborn`. Add a free FEC API key (from https://api.data.gov/signup/) to a `.env` file as `FEC_API_KEY=your_key_here`, then run all cells in `DS3000.Phase2.ipynb`. The visualizations only need the cleaned CSV files included in this repo.
+
+## Election Results (Part 6)
+
+- `house_results_2026_raw.csv`: 2026 U.S. House general-election results from [Call the Map](https://www.callthemap.com/results) (CC BY 4.0), compiled from state and county election offices. Downloaded December 1, 2026.
+- `model_data_2026.csv`: one row per candidate, combining election results with FEC spending. Use for modeling:
+  - Filter to `use_for_vote_share == True` (vote-share models) or `use_for_won == True` (win/loss models)
+  - Targets: `vote_share`, `won`
+  - Predictors: `spend_share`, `log_disbursements`, `incumbent`, `party`
+
+To get the latest certified counts, delete `house_results_2026_raw.csv` and rerun Part 6.
