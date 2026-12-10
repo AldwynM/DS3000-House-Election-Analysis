@@ -26,7 +26,7 @@ Data was retrieved on November 13, 2026. Counts may change slightly if the noteb
 | `candidate_spending_summary_2026.csv` | Spending by FEC purpose category for each candidate |
 
 ## How to Run
-Requires `pandas`, `requests`, `python-dotenv`, `matplotlib`, and `seaborn`. Add a free FEC API key (from https://api.data.gov/signup/) to a `.env` file as `FEC_API_KEY=your_key_here`, then run all cells in `DS3000.Phase2.ipynb`. The visualizations only need the cleaned CSV files included in this repo.
+Requires `pandas`, `numpy`, `requests`, `python-dotenv`, `matplotlib`, `seaborn`, and `scikit-learn` (for the machine learning section). Add a free FEC API key (from https://api.data.gov/signup/) to a `.env` file as `FEC_API_KEY=your_key_here`, then run all cells in `DS3000.Phase2.ipynb`. The visualizations only need the cleaned CSV files included in this repo.
 
 ## Election Results (Part 6)
 
